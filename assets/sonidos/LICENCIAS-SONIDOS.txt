@@ -1,0 +1,45 @@
+LICENCIAS DE LOS SONIDOS · Museo Virtual · 12 mamparas
+=====================================================
+Descargados el 2026-11-16 con la aprobación de Zeus.
+Todos son CC0 (dominio público, Creative Commons Zero 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/). CC0 no obliga a dar crédito, pero se da igual
+(regla del museo: cada cosa con su fuente). Nada de Freesound.
+La licencia se leyó en la página de cada paquete el 2026-11-16 [medido] y, en los .zip de Kenney, también en
+su License.txt [medido].
+
+Archivos del museo (assets/sonidos/pasos/) y de dónde sale cada uno
+-------------------------------------------------------------------
+
+1) «Impact Sounds» (1.0) · Kenney (www.kenney.nl) · CC0
+   Página: https://kenney.nl/assets/impact-sounds
+   (bajado con la liga de descarga que da la propia página; License.txt del .zip: «Creative Commons Zero, CC0»)
+   madera_1 … madera_5.ogg   = Audio/footstep_wood_000 … 004.ogg      (sin cambios)
+   piedra_2 … piedra_6.ogg   = Audio/footstep_concrete_000 … 004.ogg  (sin cambios; supuesto: ajuste a ojo,
+                               el paquete no trae pasos en piedra y se usan sus pasos en piso duro para el
+                               terrazo, las losas y el mármol; POR VERIFICAR de oído)
+   pasto_1 … pasto_5.ogg     = Audio/footstep_grass_000 … 004.ogg     (sin cambios)
+   tapete_1 … tapete_5.ogg   = Audio/footstep_carpet_000 … 004.ogg    (sin cambios)
+
+2) «Different steps on wood, stone, leaves, gravel and mud» · TinyWorlds · CC0
+   Página: https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud
+   piedra_1.ogg              = stone01.ogg (sin cambios)
+
+3) «Footsteps» · GboxMikeFozzy · CC0 (pasos grabados en un paso subterráneo del metro, según su autor)
+   Página: https://opengameart.org/content/footsteps-0
+   concreto_1 … concreto_6.ogg = 01-footstep.ogg … 06-footstep.ogg (sin cambios)
+
+4) «Water Splash and sand footsteps» · Peludo · CC0
+   Página: https://opengameart.org/content/water-splash-and-sand-footsteps
+   (el autor pide, sin obligar, mencionar su página de itch.io; la página de OpenGameArt no da la liga)
+   agua_1.wav                = splash1.wav recortado de 0.53 s a 1.13 s, con fundidos de 0.01 s y 0.15 s
+   agua_2.wav                = splash2.wav recortado de 0.62 s a 1.17 s, con fundidos de 0.01 s y 0.15 s
+                               (recortes hechos en este equipo con Python, módulo wave; el original dura
+                               2.6 s y 1.7 s [medido], demasiado para un paso)
+
+5) «RPG Audio» · Kenney (www.kenney.nl) · CC0
+   Página: https://kenney.nl/assets/rpg-audio
+   Se bajó y se revisó (trae footstep00 … footstep09.ogg), pero NO se usa: sus nombres no dicen sobre qué
+   superficie se grabaron y el paquete «Impact Sounds» ya trae pasos en madera con su nombre.
+
+Sin muestras descargadas: ninguna superficie. Las seis (madera, piedra, concreto, pasto, agua, tapete) tienen
+archivos; si alguno falla al leerse, js/sonido.js vuelve a los pasos sintetizados de esa superficie.
