@@ -13,6 +13,18 @@ Se abre con cualquier navegador moderno; no necesita instalar nada.
 - Mando de juegos: también funciona.
 - En Ajustes se cambian el sonido, los subtítulos, la calidad y otras opciones.
 
+## Con visor de realidad virtual
+
+En el celular, la pantalla de inicio ofrece «🥽 Entrar en VR». Funciona con un visor de cartón:
+
+1. Conecta primero el mando Bluetooth al celular (opcional, pero recomendado).
+2. Abre esta página, toca «🥽 Entrar en VR» y acepta el permiso de movimiento si lo pide (iPhone).
+3. Mete el celular en el visor, acostado.
+
+Con el mando: palanca izquierda para caminar, palanca derecha para girar, X para examinar,
+B para regresar, Start para salir de VR. Si se ve doble o borroso, LB y RB ajustan la
+separación de las lentes hasta que las dos imágenes se junten.
+
 ## Mamparas, imágenes y audios
 
 Cada mampara tiene dos caras, con su imagen, audio, subtítulos, ficha y crédito.
