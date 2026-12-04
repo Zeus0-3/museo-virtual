@@ -1,4 +1,4 @@
-# Museo Virtual
+# Museo Virtual de Bolsillo
 
 Recorrido en 3D, en el navegador, por un museo de la energía en México con cuatro salas:
 Nueva España, Pemex, CFE y Luz y Fuerza del Centro, y energías renovables.
