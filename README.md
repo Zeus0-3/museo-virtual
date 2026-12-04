@@ -22,15 +22,15 @@ En el celular, la pantalla de inicio ofrece «🥽 Entrar en VR». Funciona con 
 3. Mete el celular en el visor, acostado.
 
 Con el mando: palanca izquierda para caminar, palanca derecha para girar, X para examinar,
-B para regresar, Start para salir de VR. Si se ve doble o borroso, LB y RB ajustan la
+B para regresar, LB para sacar o guardar la lupa (RT y LT acercan y alejan), Start para
+salir de VR. Si se ve doble o borroso, mantén Select y pulsa LB o RB para ajustar la
 separación de las lentes hasta que las dos imágenes se junten.
 
 ## Mamparas, imágenes y audios
 
 Cada mampara tiene dos caras, con su imagen, audio, subtítulos, ficha y crédito.
-Las imágenes con derechos reservados se muestran sólo en el museo físico: en esta versión
-esa cara dice «Imagen disponible en el museo físico» y conserva el título, el audio, los
-subtítulos, la ficha y el crédito.
+Cada imagen lleva el crédito de su fuente original y sus derechos pertenecen a sus autores;
+se muestran con fines educativos, como parte de un proyecto de clase.
 Varias imágenes fueron reescaladas con IA por los equipos para imprimirlas; el crédito es de
 la fuente original. Los audios fueron cedidos por su autor para este museo.
 
